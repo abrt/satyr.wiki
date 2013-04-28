@@ -2,7 +2,7 @@
 Python API
 ==========
 
-This wiki page documents the current state of the satyr Python API. See
+This wiki page documents the current state of the satyr Python API (except explicit getters and setters, patch pending). See
 `Problem type-agnostic interface`_ and `Other proposed changes`_ for some
 ideas.
 
