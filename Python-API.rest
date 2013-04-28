@@ -158,3 +158,93 @@ CoreThread
 ----------
 
 (Not yet implemented)
+
+Stacktrace objects
+==================
+
+GdbStacktrace
+-------------
+
+Constructor:
+
+- ``GdbStacktrace()`` - empty stacktrace
+- ``GdbStacktrace(str)`` - parse *str*
+
+Attributes:
+
+- ``threads`` - list of threads
+- ``libs`` - list of shared libraries
+- ``crashthread`` - TODO
+- ``crashframe`` - TODO
+
+Methods:
+
+- ``find_crash_frame()``
+- ``find_crash_thread()``
+- ``limit_frame_depth()``
+- ``quality_simple()``
+- ``quality_complex()``
+- ``get_duplication_hash()``
+- ``find_address()``
+- ``set_libnames()``
+- ``normalize()``
+- ``get_optimized_thread()``
+- ``dup()``
+
+Kerneloops
+----------
+
+Constructor:
+
+- ``Kerneloops()`` - empty stacktrace
+- ``Kerneloops(str)`` - parse *str*
+
+Attributes:
+
+- `frames` - list of frames
+- `modules` - list of modules
+
+Methods:
+
+- ``normalize()``
+- ``dup()``
+
+PythonStacktrace
+----------------
+
+Constructor:
+
+- ``PythonStacktrace()`` - empty stacktrace
+- ``PythonStacktrace(str)`` - parse *str*
+
+Attributes:
+
+- ``frames``
+- ``file_name``
+- ``file_line``
+- ``exception_name``
+
+Methods:
+
+- ``dup()``
+
+JavaStacktrace
+--------------
+
+Constructor:
+
+- ``JavaStacktrace()`` - emtpy stacktrace
+- ``JavaStacktrace(str)`` - parse *str*
+
+Attributes:
+
+- ``threads`` - list of threads
+
+Methods:
+
+- ``dup()``
+
+CoreStacktrace
+--------------
+
+(Not yet implemented)
