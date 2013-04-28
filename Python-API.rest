@@ -2,6 +2,8 @@
 Python API
 ==========
 
+.. contents:: Table of contents
+
 Frame objects
 =============
 
@@ -54,6 +56,7 @@ Attributes:
 - ``from_module_name``
 
 Methods:
+
 - ``cmp()``
 - ``dup()``
 
