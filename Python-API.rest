@@ -2,6 +2,10 @@
 Python API
 ==========
 
+This wiki page documents the current state of the satyr Python API. See
+`Problem type-agnostic interface`_ and `Other proposed changes`_ for some
+ideas.
+
 .. contents:: Table of contents
 
 Frame objects
@@ -297,3 +301,74 @@ Methods:
 - ``get_object()``
 - ``get_merge_level()``
 - ``cut()``
+
+Problem type-agnostic interface
+===============================
+
+There are three main families of classes in the API - *frame*, *thread*, and
+*stacktrace*. Currently, some of the attributes and methods are not named
+consistently, like ``GdbFrame.source_line`` and ``PythonFrame.file_line``.
+Uniform interface for members that are common for all problem types would allow
+us to write functions that are not problem type specific.
+
+The absence of *thread* class for some problem types should not be a problem,
+the *stacktrace* can provide the *thread* interface (and its ``threads``
+attribute would be one item list containing reference to the object itself).
+
+Below is a proposed abstract interface (does not need to be actually
+implemented and inherited from due to the way OO works in Python).
+
+AbstractFrame
+-------------
+
+Attributes:
+
+- TODO
+
+Methods:
+
+- TODO
+
+AbstractThread
+--------------
+
+Attributes:
+
+- ``frames``
+- TODO
+
+Methods:
+
+- TODO
+
+AbstractStacktrace
+------------------
+
+Attributes:
+
+- ``threads``
+- TODO
+
+Methods:
+
+- TODO
+
+Other proposed changes
+======================
+
+- provide ``__cmp__()`` instead of ``cmp()`` so that ordinary comparison operators can be used `#59 <https://github.com/abrt/satyr/issues/59>`_
+- similarly, do not provide explicit ``dup()`` `#59 <https://github.com/abrt/satyr/issues/59>`_
+- creating distance matrices only works for GdbThreads, should work on all types
+
+  - missing support in the library `#63 <https://github.com/abrt/satyr/issues/63>`_
+
+- all *stacktrace* classes should implement ``duphash()`` (or *thread* objects?)
+
+  - missing support in the library `#66 <https://github.com/abrt/satyr/issues/66>`_
+
+- all *thread* classes should implement ``get_optimized_thread()``-like method
+
+  - missing support in the library `#64 <https://github.com/abrt/satyr/issues/64>`_
+
+- python class for ``struct sr_report``, data type for entire uReport?
+
