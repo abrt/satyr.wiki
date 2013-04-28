@@ -1,4 +1,107 @@
-``wiki``
-```
-test
-```
+==========
+Python API
+==========
+
+Frame objects
+=============
+
+GdbFrame
+--------
+
+Constructor:
+
+- ``GdbFrame()`` - empty frame
+- ``GdbFrame(str)`` - parse *str*
+
+Attributes:
+
+- ``function_name``
+- ``function_type``
+- ``number``
+- ``source_file``
+- ``source_line``
+- ``signal_handler_called``
+- ``address``
+- ``library_name``
+
+Methods:
+
+- ``dup()``
+- ``cmp()``
+- ``calls_func()``
+- ``calls_func_in_file()``
+
+KerneloopsFrame
+---------------
+
+Constructor:
+
+- ``KerneloopsFrame`` - empty frame
+- ``KerneloopsFrame`` - parse *str*
+
+Attributes:
+
+- ``reliable``
+- ``address``
+- ``function_name``
+- ``function_offset``
+- ``length``
+- ``module_name``
+- ``from_address``
+- ``from_function_name``
+- ``from_function_offset``
+- ``from_function_length``
+- ``from_module_name``
+
+Methods:
+- ``dup()``
+- ``cmp()``
+
+PythonFrame
+-----------
+
+Constructor:
+
+- ``PythonFrame()`` - empty frame
+- ``PythonFrame(str)`` - parse *str*
+
+Attributes:
+
+- ``file_name``
+- ``file_line``
+- ``function_name``
+- ``line_contents``
+- ``is_module``
+
+Methods:
+
+- ``dup()``
+- ``cmp()``
+
+JavaFrame
+---------
+
+Constructor:
+
+- ``JavaFrame()`` - empty frame
+- ``JavaFrame(str)`` - parse *str*
+
+Attributes:
+
+- ``name``
+- ``file_name``
+- ``file_line``
+- ``class_path``
+- ``message``
+- ``is_native``
+- ``is_exception``
+
+Methods:
+
+- ``dup()``
+- ``cmp()``
+
+CoreFrame
+---------
+
+(Not yet implemented)
