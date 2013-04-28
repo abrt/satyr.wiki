@@ -26,10 +26,10 @@ Attributes:
 
 Methods:
 
-- ``dup()``
-- ``cmp()``
 - ``calls_func()``
 - ``calls_func_in_file()``
+- ``cmp()``
+- ``dup()``
 
 KerneloopsFrame
 ---------------
@@ -54,8 +54,8 @@ Attributes:
 - ``from_module_name``
 
 Methods:
-- ``dup()``
 - ``cmp()``
+- ``dup()``
 
 PythonFrame
 -----------
@@ -75,8 +75,8 @@ Attributes:
 
 Methods:
 
-- ``dup()``
 - ``cmp()``
+- ``dup()``
 
 JavaFrame
 ---------
@@ -98,10 +98,63 @@ Attributes:
 
 Methods:
 
-- ``dup()``
 - ``cmp()``
+- ``dup()``
 
 CoreFrame
 ---------
+
+(Not yet implemented)
+
+Thread objects
+==============
+
+(no KerneloopsThread)
+(no PythonThread)
+
+GdbThread
+---------
+
+Constructor:
+
+- ``GdbThread()`` - empty thread
+- ``GdbThread(str, only_funs=True)`` - parse *str*
+
+Attributes:
+
+- ``number``
+- ``frames`` - list of frames
+
+Methods:
+
+- ``quality_counts()``
+- ``quality()``
+- ``format_funs()``
+- ``cmp()``
+- ``dup()``
+
+JavaThread
+----------
+
+Constructor:
+
+- ``JavaThread()`` - empty thread
+- ``JavaThread(str)`` - parse *str*
+
+Attributes:
+
+- ``number``
+- ``frames`` - list of frames
+
+Methods:
+
+- ``quality_counts()``
+- ``quality()``
+- ``format_funs()``
+- ``cmp()``
+- ``dup()``
+
+CoreThread
+----------
 
 (Not yet implemented)
