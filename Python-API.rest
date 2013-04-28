@@ -248,3 +248,49 @@ CoreStacktrace
 --------------
 
 (Not yet implemented)
+
+Other objects
+=============
+
+GdbSharedlib
+------------
+
+Constructor:
+
+- ``GdbSharedlib()``
+
+Attributes:
+
+- ``from``
+- ``to``
+- ``symbols``
+- ``soname``
+
+Distances
+---------
+
+Constructor:
+
+- ``Distances(metric, threads, m)`` - compares first *m* *threads* with others using *metric*
+- ``Distances(m, n)`` - creates *m* times *n* distance matrix
+
+Methods:
+
+- ``get_size()``
+- ``get_distance()``
+- ``set_distance()``
+- ``dup()``
+
+Dendrogram
+----------
+
+Constructor:
+
+- ``Dendrogram(distances)``
+
+Methods:
+
+- ``get_size()``
+- ``get_object()``
+- ``get_merge_level()``
+- ``cut()``
