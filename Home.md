@@ -1,1 +1,1 @@
-Hello! If you are looking for a documentation, some might be found at the [main ABRT wiki](https://github.com/abrt/abrt/wiki/ABRT-Project).
+Hello! If you are looking for a documentation, you might find some at the [main ABRT wiki](https://github.com/abrt/abrt/wiki/ABRT-Project).
