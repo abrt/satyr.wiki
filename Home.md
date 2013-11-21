@@ -1,5 +1,1 @@
-Welcome to the satyr wiki!
-
-- [[Continuous Integration|http://travis-ci.org/#!/karelklic/satyr]] of the git repository
-- http://git.b42.cz/ms-thesis.git/blob/HEAD:/text/ms-thesis.latex
-- Overview of the [[Python API]]
+Hello! If you are looking for a documentation, some might be found at the [main ABRT wiki](https://github.com/abrt/abrt/wiki/ABRT-Project).
