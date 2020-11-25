@@ -1,5 +1,7 @@
 The following steps are partially automated by Makefile release-{major,minor} targets.
 
+## In upstream git repository (https://github.com/abrt)
+
 1. create source (tarball)
 2. rename the `unreleased` section in `NEWS` to the new version and create an empty `unreleased section`
 3. create a release commit
@@ -15,7 +17,7 @@ Example for a minor release:
 2. `$ git push origin master`
 3. `$ git push --tags origin master`
 
-# In dist-git repository 
+## In dist-git repository 
 Clone the repository via `$ fedpkg clone $REPO_NAME`.
 
 1. add a new source file (you get the file from upstream repo) `$ fedpkg new-sources $UPSTREAM_SOURCE`
