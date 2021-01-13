@@ -7,15 +7,16 @@ The following steps are partially automated by Makefile release-{major,minor} ta
 3. create a release commit
 4. create git tag
 5. push the created commit and tag into git repository.
-6. go to https://github.com/abrt/satyr/releases, draft a new release using the most recent tag (the one that you just pushed) and attach `satyr-X.Y.tar.gz` that was generated when you ran `make release-{major,minor}`
+6. go to https://github.com/abrt/satyr/releases, draft a new release using the most recent tag (the one that you just pushed) and attach `satyr-X.Y.tar.gz` that was generated when you ran `make dist`
   
 Example for a minor release:
 
 1. `$ vim NEWS`
 2. `$ git add NEWS`
-1. `$ make release-minor`
-2. `$ git push origin master`
-3. `$ git push --tags origin master`
+3. `$ make release-minor`
+4. `$ git push origin master`
+5. `$ git push --tags origin master`
+6. `$ git dist`
 
 ## In dist-git repository 
 Clone the repository via `$ fedpkg clone $REPO_NAME`.
