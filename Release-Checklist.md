@@ -16,7 +16,7 @@ Example for a minor release:
 3. `$ make release-minor`
 4. `$ git push origin master`
 5. `$ git push --tags origin master`
-6. `$ git dist`
+6. `$ make dist`
 
 ## In dist-git repository 
 Clone the repository via `$ fedpkg clone $REPO_NAME`.
