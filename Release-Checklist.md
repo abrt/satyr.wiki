@@ -2,8 +2,8 @@ The following steps are partially automated by Makefile release-{major,minor} ta
 
 ## In upstream git repository (https://github.com/abrt)
 
-1. create source (tarball)
-2. rename the `unreleased` section in `NEWS` to the new version and create an empty `unreleased section`
+1. rename the `unreleased` section in `NEWS` to the new version and create an empty `unreleased section`
+2. create source (tarball)
 3. create a release commit
 4. create git tag
 5. push the created commit and tag into git repository.
