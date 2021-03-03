@@ -21,7 +21,7 @@ Example for a minor release:
 ## In dist-git repository 
 Clone the repository via `$ fedpkg clone $REPO_NAME`.
 
-1. add a new source file (you get the file from upstream repo) `$ fedpkg new-sources $UPSTREAM_SOURCE`
+1. add a new source file (you get the file from upstream repo) `$ fedpkg new-sources $UPSTREAM_SOURCE_TARBALL`
 2. modify spec file
     * change `Version` to the new one
     * set `Release` to `1%{?dist}`
